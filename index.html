@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>اكتشف الأقصر | موقع سياحي</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="top-bar">
+<div class="container d-flex justify-content-between align-items-center">
+<span>✦ اكتشف الأقصر</span>
+<div class="top-links"><span>info@discoverluxor.com</span><span>📞 0100 000 0000</span></div>
+</div>
+</div>
+
+<nav class="navbar navbar-expand-lg sticky-top">
+<div class="container">
+<a class="navbar-brand" href="#">اكتشف <span>الأقصر</span><small>مصر</small></a>
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">☰</button>
+<div class="collapse navbar-collapse" id="nav">
+<ul class="navbar-nav mx-auto">
+<li class="nav-item"><a class="nav-link" href="#places">الأماكن</a></li>
+<li class="nav-item"><a class="nav-link" href="#about">عن الأقصر</a></li>
+<li class="nav-item"><a class="nav-link" href="#gallery">الجاليري</a></li>
+</ul>
+<a href="#places" class="nav-btn">اكتشف دلوقتي</a>
+</div>
+</div>
+</nav>
+
+<header class="hero" id="home">
+<div class="hero-overlay"></div>
+<div class="container text-center hero-content">
+<p class="hero-script">اكتشف الأقصر</p>
+<h1>فين تحب تروح في الأقصر؟</h1>
+<p class="hero-sub">اكتشف أجمل وأعرق الأماكن في الأقصر</p>
+<div class="search-hero">
+<div class="search-item"><i class="bi bi-search"></i><div><label>ابحث عن</label><input id="placeSearch" placeholder="اكتب اسم مكان..."></div></div>
+<div class="search-item"><i class="bi bi-grid"></i><div><label>التصنيف</label><select id="categorySelect"><option value="all">الكل</option><option value="temples">معابد</option><option value="tombs">مقابر</option><option value="landmarks">خروجات</option></select></div></div>
+<button class="search-btn" onclick="document.getElementById('places').scrollIntoView({behavior:'smooth'})">ابحث</button>
+</div>
+<p class="browse">أو تصفح الأماكن ↓</p>
+</div>
+</header>
+
+<section class="places-section" id="places">
+<div class="container">
+<div class="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-3">
+<h2 class="section-title">أشهر الأماكن في الأقصر</h2>
+<div class="filter-buttons">
+<button class="filter-btn active" data-filter="all">الكل</button>
+<button class="filter-btn" data-filter="temples">معابد</button>
+<button class="filter-btn" data-filter="tombs">مقابر</button>
+<button class="filter-btn" data-filter="landmarks">خروجات</button>
+</div>
+</div>
+<div class="row g-4" id="placesGrid"></div>
+<p class="no-results" id="noResults">مفيش نتايج، جرب كلمة تانية</p>
+</div>
+</section>
+
+<section class="about-section section-padding" id="about">
+<div class="container"><div class="row align-items-center g-5">
+<div class="col-md-6"><img class="about-img" src="https://www.travedadmc.com/assets/img/karnak-hd.webp" onerror="this.onerror=null;this.src='https://skytoursegypt.com/wp-content/uploads/2024/08/luxor-temple-636x426.jpg'"></div>
+<div class="col-md-6">
+<span class="section-subtitle">اكتشف الأقصر</span>
+<h2 class="section-title">الأقصر .. عاصمة الحضارة</h2>
+<p class="about-text">الأقصر فيها تلت آثار العالم. من معبد الكرنك لوادي الملوك لمعبد حتشبسوت، كل خطوة فيها حكاية عمرها ٧٠٠٠ سنة. هنا هتشوف الشمس بتنزل على النيل والمعابد بتنور بالليل.</p>
+<div class="about-stats"><div><strong>٧٠٠٠+</strong><span>سنة حضارة</span></div><div><strong>٦</strong><span>أماكن مميزة</span></div><div><strong>٣/١</strong><span>آثار العالم</span></div></div>
+<a href="#gallery" class="main-btn">شوف الصور ↓</a>
+</div>
+</div></div>
+</section>
+
+<section class="gallery-section section-padding" id="gallery">
+<div class="container">
+<h2 class="section-title text-center mb-5">جاليري الأقصر</h2>
+<div class="gallery-collage">
+<img src="https://www.travedadmc.com/assets/img/karnak-hd.webp" class="g1" onerror="this.onerror=null;this.src='https://skytoursegypt.com/wp-content/uploads/2024/08/luxor-temple-636x426.jpg'">
+<img src="https://smilrejser-dk.imgix.net/hatshepsut-tempel-luxor-egypten-klipper01.jpg?auto=format&fit=crop&ixlib=react-9.11.0&w=800&q=75" class="g2" onerror="this.onerror=null;this.src='https://www.travedadmc.com/assets/img/karnak-hd.webp'">
+<img src="https://www.egypttoursplus.com/wp-content/uploads/2025/07/Colossi-Of-Memnon-Valley-Of-Kings-Luxor-Egypt-2.webp" class="g3" onerror="this.onerror=null;this.src='https://skytoursegypt.com/wp-content/uploads/2024/08/luxor-temple-636x426.jpg'">
+<img src="https://skytoursegypt.com/wp-content/uploads/2024/08/luxor-temple-636x426.jpg" class="g4" onerror="this.onerror=null;this.src='https://www.travedadmc.com/assets/img/karnak-hd.webp'">
+<img src="https://a-us.storyblok.com/f/1018767/1536x864/0d395a916c/optional-tile-hot-air-balloon-ride-in-luxor-1536x864.jpg" class="g5" onerror="this.onerror=null;this.src='https://www.travedadmc.com/assets/img/karnak-hd.webp'">
+</div>
+</div>
+</section>
+
+<section class="quote-section text-center"><div class="container"><h2>اكتشف الأقصر .. حكاية عمرها ٧٠٠٠ سنة</h2><p>اكتشف الأقصر — ٢٠٢٦</p></div></section>
+
+<footer class="footer"><div class="container text-center"><h3>اكتشف <span>الأقصر</span></h3><p>اتعمل بحب في الأقصر ❤️</p><p style="font-size:12px;color:#999">© <span id="currentYear"></span> اكتشف الأقصر</p></div></footer>
+
+<div class="modal fade" id="placeModal" tabindex="-1"><div class="modal-dialog modal-dialog-centered"><div class="modal-content place-modal"><div class="modal-header"><h5 class="modal-title" id="modalTitle"></h5><button class="btn-close ms-0" data-bs-dismiss="modal"></button></div><div class="modal-body"><img id="modalImage" class="modal-image"><p id="modalDescription"></p><span id="modalCategory" class="modal-category"></span></div></div></div></div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
